@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc079/tls/v1/juan/67
+seq: 67
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 求一術通解
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc079.xml
+hash: sha256:a2aa6fd91a6e4b158db001fc69221e63d8504ac8a4a32a31d472770b58452470

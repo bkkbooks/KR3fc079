@@ -1,0 +1,28 @@
+canonical_identifier: bkk:krp/KR3fc079/tls/v1/markers/60
+seq: 60
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fc079_tls_001-p30.s8}
+  - {type: line-break, offset: 0, content: '', id: KX_8_dup24, _xml_error: duplicate-id, _xml_original_id: KX_8}
+  - {type: 'tls:seg', offset: 22, content: '', id: KR3fc079_tls_001-p30.s9}
+  - {type: line-break, offset: 22, content: '', id: KX_9_dup24, _xml_error: duplicate-id, _xml_original_id: KX_9}
+  - {type: 'tls:seg', offset: 29, content: '', id: KR3fc079_tls_001-p30.s10}
+  - {type: line-break, offset: 29, content: '', id: KX_10_dup26, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 34, content: '', id: KR3fc079_tls_001-p30.s12}
+  - {type: line-break, offset: 34, content: '', id: KX_12_dup22, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 55, content: '', id: KR3fc079_tls_001-p30.s13}
+  - {type: line-break, offset: 55, content: '', id: KX_13_dup22, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 66, content: '', id: KR3fc079_tls_001-p30.s16}
+  - {type: line-break, offset: 66, content: '', id: KX_16_dup25, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: punctuation, offset: 84, content: □, id: KR3fc079_tls_060-bkkpn1}
+  - {type: 'tls:seg', offset: 86, content: '', id: KR3fc079_tls_001-p30.s17}
+  - {type: line-break, offset: 86, content: '', id: KX_17_dup26, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: 'tls:seg', offset: 95, content: '', id: KR3fc079_tls_001-p30.s18}
+  - {type: line-break, offset: 95, content: '', id: KX_18_dup25, _xml_error: duplicate-id, _xml_original_id: KX_18}
+  - {type: 'tls:seg', offset: 113, content: '', id: KR3fc079_tls_001-p30.s21}
+  - {type: line-break, offset: 113, content: '', id: KX_21_dup19, _xml_error: duplicate-id, _xml_original_id: KX_21}
+  - {type: punctuation, offset: 126, content: □, id: KR3fc079_tls_060-bkkpn2}
+  - {type: punctuation, offset: 127, content: □, id: KR3fc079_tls_060-bkkpn3}
+  back: []
+hash: sha256:5708aa47d6ecf359e9ac2fda6eefde386bfb7c393d8f14a09dcd44427d60b4e6
