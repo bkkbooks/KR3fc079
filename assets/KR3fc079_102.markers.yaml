@@ -12,16 +12,13 @@ markers:
   - {type: punctuation, offset: 8, content: □, id: KR3fc079_tls_102-bkkpn5}
   - {type: punctuation, offset: 9, content: □, id: KR3fc079_tls_102-bkkpn6}
   - {type: punctuation, offset: 10, content: □, id: KR3fc079_tls_102-bkkpn7}
-  - {type: substitution, offset: 10, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3192}}
   - {type: punctuation, offset: 11, content: □, id: KR3fc079_tls_102-bkkpn8}
-  - {type: substitution, offset: 11, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3192}}
   - {type: punctuation, offset: 12, content: □, id: KR3fc079_tls_102-bkkpn9}
   - {type: 'tls:seg', offset: 12, content: '', id: KR3fc079_tls_001-p51.s4}
   - {type: line-break, offset: 12, content: '', id: KX_4_dup43, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: punctuation, offset: 20, content: ○, id: KR3fc079_tls_102-bkkpn10}
   - {type: 'tls:seg', offset: 32, content: '', id: KR3fc079_tls_001-p51.s5}
   - {type: line-break, offset: 32, content: '', id: KX_5_dup42, _xml_error: duplicate-id, _xml_original_id: KX_5}
-  - {type: substitution, offset: 48, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
   - {type: punctuation, offset: 52, content: ○, id: KR3fc079_tls_102-bkkpn11}
   - {type: 'tls:seg', offset: 52, content: '', id: KR3fc079_tls_001-p51.s6}
   - {type: line-break, offset: 52, content: '', id: KX_6_dup39, _xml_error: duplicate-id, _xml_original_id: KX_6}
@@ -39,4 +36,4 @@ markers:
   - {type: punctuation, offset: 98, content: □, id: KR3fc079_tls_102-bkkpn14}
   - {type: punctuation, offset: 101, content: □, id: KR3fc079_tls_102-bkkpn15}
   back: []
-hash: sha256:4a28103e88d341383fd230057185c8ac961ee83bed5cc6fb25daf4cd19732c3d
+hash: sha256:82b4fe6e687e32a5a6bae356d8acf4e3d7feb9e1b480369c71c29c260b98abee
